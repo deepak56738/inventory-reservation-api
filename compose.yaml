@@ -1,0 +1,9 @@
+services:
+  api:
+    build:
+      context: .
+      target: runtime
+    image: inventory-reservation-api:local
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
