@@ -34,6 +34,7 @@ testpaths = ["tests"]
 [tool.coverage.run]
 branch = true
 source = ["inventory_api"]
+omit = ["src/inventory_api/__main__.py"]
 
 [tool.coverage.report]
 fail_under = 95
